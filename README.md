@@ -49,4 +49,4 @@ go test ./internal/cache/...
 
 ## Contato
 
-Desenvolvido por [Luca Lucarelli](https://github.com/LucaLucareli).
+Desenvolvido por [Luca Almeida Lucareli](https://github.com/LucaLucareli).
